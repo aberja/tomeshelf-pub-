@@ -2,7 +2,7 @@
 
 TomeShelf is an Audiobookshelf client for iPhone, iPad, Mac and Linux. Here is how to get help, report a problem, or ask for a feature.
 
-Last updated: November 29, 2026
+Last updated: December 31, 2026
 
 ## Getting help
 
@@ -42,7 +42,21 @@ Do **not** post your server address, username, password, API key or sign-in toke
 No. TomeShelf is a client for Audiobookshelf and needs a running server. Learn more at https://www.audiobookshelf.org.
 
 **What does it cost?**
-On Apple devices, one purchase (US $3.99) covers iPhone, iPad and Mac. The Linux version is free.
+On iPhone, iPad and Mac, TomeShelf is free to download and use. One optional purchase, TomeShelf Pro (US $4.99), adds downloads and the Offline Library. You pay once for iPhone, iPad and Mac, with no subscription. Prices in other countries can differ. The Linux version is free, with everything included.
+
+**What does TomeShelf Pro add?**
+Two features that let you listen without a connection:
+
+- **Downloads:** save a book or a podcast episode on your device.
+- **Offline Library:** keep all the books of a server on your device.
+
+Everything else is free. TomeShelf plays the books and podcasts on your own Audiobookshelf server, and Pro does not add any.
+
+**I bought TomeShelf before it was free. Do I pay again?**
+No. If you got TomeShelf from the App Store before it became free on December 30, 2026, you already have Pro. Update to the latest version, and look at "TomeShelf Pro" in the server list. It says "Unlocked. You bought TomeShelf before it was free." If it does not, select "Restore Purchases" there.
+
+**I bought TomeShelf Pro. How do I get it on my other devices?**
+Use the same Apple Account for the App Store on each device. If Pro is still locked, select "Restore Purchases" under "TomeShelf Pro" in the server list.
 
 **Which Linux systems does it run on?**
 x86_64 or aarch64 with glibc 2.39 or newer: Ubuntu 24.04+, Debian 13+, Fedora 40+, and rolling distributions such as Arch. It needs mpv, libsecret, sqlite and dbus; the installer checks for them and tells you what to install. Installing, updating and removing are covered in the [README](README.md#linux).
@@ -54,7 +68,7 @@ Yes. Add as many as you like; each keeps its own library and downloads.
 Yes. Run `tomeshelf-cli serve` in its own terminal or tmux pane. The app attaches to it, and quitting the app leaves playback running.
 
 **Does TomeShelf send my data anywhere?**
-Only to your Audiobookshelf server, plus Apple's podcast directory when you use Discover, a podcast's feed when you preview a show, and GitHub for update checks on Linux. See [PRIVACY.md](PRIVACY.md).
+Only to your Audiobookshelf server, plus Apple's podcast directory when you use Discover, a podcast's feed when you preview a show, and GitHub for update checks on Linux. On Apple devices, the App Store handles the purchase of TomeShelf Pro. See [PRIVACY.md](PRIVACY.md).
 
 **How do I delete my data?**
 Remove the server in TomeShelf. The details for each platform are in [PRIVACY.md](PRIVACY.md#deleting-your-data).
