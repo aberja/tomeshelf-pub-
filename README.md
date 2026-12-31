@@ -5,7 +5,7 @@
 TomeShelf is an independent, third-party client for [Audiobookshelf](https://www.audiobookshelf.org/) (ABS), the self-hosted server for audiobooks and podcasts. It is not affiliated with the Audiobookshelf project. It runs on Linux, iOS, iPadOS and macOS.
 
 - **Linux**: free. A desktop app and a terminal app.
-- **Apple**: [TomeShelf on the App Store](https://apps.apple.com/us/app/tomeshelf/id6761666925). One purchase covers iPhone, iPad and Mac.
+- **Apple**: [TomeShelf on the App Store](https://apps.apple.com/us/app/tomeshelf/id6761666925), free for iPhone, iPad and Mac. One optional purchase, TomeShelf Pro (US $4.99), adds downloads and the Offline Library.
 
 TomeShelf is in active development. Work on it started in March 2026. The Linux apps had [more than 40 releases](https://github.com/Tuareg0xFFFF/TomeShelf-PUB-/releases) after the first one in September 2026. Each new Linux release is signed, and the updater checks the signature before it installs the release. Automatic tests cover the shared core and each app.
 
@@ -14,7 +14,7 @@ The design and the features of TomeShelf come from how I listen to audiobooks an
 - A native app on each platform, from one code base.
 - A modern design.
 - Automatic sync with the ABS server.
-- A full offline mode. Turn on the Offline Library for a server, and the app keeps a copy of each book on the device. With or without the Offline Library, you can download one book or remove its download. Podcast episodes work in the same way: you decide which episodes to keep.
+- A full offline mode. Turn on the Offline Library for a server, and the app keeps a copy of each book on the device. With or without the Offline Library, you can download one book or remove its download. Podcast episodes work in the same way: you decide which episodes to keep. On Apple devices, downloads and the Offline Library need TomeShelf Pro.
 - Podcasts are a full part of the app. Discover finds new shows and adds them to your ABS server, which downloads their episodes.
 - Book collections that you can make and change in the app.
 - Playback control at night with no screen, keyboard or mouse: one, two or three presses of AirPods control playback.
@@ -199,7 +199,7 @@ For help with a problem, see [Support](SUPPORT.md).
 
 ## Apple
 
-TomeShelf for iPhone, iPad and Mac is on the [App Store](https://apps.apple.com/us/app/tomeshelf/id6761666925). One purchase covers all three.
+TomeShelf for iPhone, iPad and Mac is on the [App Store](https://apps.apple.com/us/app/tomeshelf/id6761666925). It is free. One optional purchase, TomeShelf Pro (US $4.99), adds downloads and the Offline Library on all three. If you bought TomeShelf before it was free, you already have Pro. See [What does it cost?](SUPPORT.md#frequently-asked-questions)
 
 ### iPhone and iPad
 
